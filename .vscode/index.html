@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!-- the reusbable blocks of code for executing days name with perfect time and condotion
+
+  create a function to run block of code if certain condition is met.
+
+  just enter fist three digit of day in first argument then comma, and enter second argument and enter you name
+
+  conditions:
+  condtion = "mon" print = "monday"
+  condtion = "tue" print = "tuesday"
+  condtion = "wed" print = "wednesday"
+  condtion = "thu" print = "thursday"
+  condtion = "fri" print = "friday"
+  condtion = "sat" print = saturday
+  condtion = "sun" print = sunday
+  
+    -->
+
+    <!-- features switch shrtand property of it else (from ECM book) and fat arrow function, and function expression in current situation  and also back tics in document.write()-->
+
+    <script>
+      let day = (val,name) => {
+        switch (val){
+          case "mon": document.write(`Hello, ${name} we informed you at 'monday' according to office recuirement.`)
+          break;
+          case "tue": document.write(`Hello, ${name} we informed you at 'tuesday' according to office recuirement.`)
+          break;
+          case "wed": document.write(`Hello, ${name} we informed you at 'wednesday' according to office recuirement.`)
+          break;
+          case "thu": document.write(`Hello, ${name} we informed you at 'thursday' according to office recuirement.`)
+          break;
+          case "fri": document.write(`Hello, ${name} we informed you at 'friday' according to office recuirement.`)
+          break;
+          case "sat": document.write(`Hello, ${name} we informed you at 'saturday' according to office recuirement.`)
+          break;
+          case "sun": document.write(`Hello, ${name} we informed you at 'sunday' according to office recuirement.`)
+          break;
+          default: document.write(`kindly, ${name} enter valid day (three fist digits) & , comma and print your name"`)
+        }
+      }
+    day('wed','sheeraz');
+    </script>
+</body>
+</html>
